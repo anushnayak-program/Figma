@@ -1,0 +1,28 @@
+* { box-sizing:border-box; }
+
+body { font-family:Arial, sans-serif; max-width:375px; height:100dvh; margin:auto; display:flex; flex-direction:column; }
+
+header { position:relative; background:#f7f7f7; line-height:50px; text-align:center; font-weight:bold; }
+header a { position:absolute; color:#007aff; font-weight:normal; }
+
+.edit { left:16px; }
+.new { right:16px; top:13px;line-height:0; }
+
+nav { display:flex; justify-content:space-between; padding: 12px 16px; color:#007aff; font-size:17px; }
+
+
+main { flex:1; display:flex; flex-direction:column; }
+
+.chat { flex: 1; display: flex; align-items: center; gap:12px; padding: 0 12px; background:#fff; border-bottom: 1px solid #e5e5ea; }
+.chat:hover, .chat:active { background:#e7f1ff; }
+.chat img { width:52px; height:52px; border-radius:50%; }
+
+.chat div { flex: 1; position:relative; padding-right:22px; }
+.chat span { position:absolute; right:22px; top:2px; color:#888; font-size:13px; }
+.chat p { color:#888; font-size:13px; line-height:16px; margin-top:2px; }
+
+footer { display:flex; justify-content:space-around; background:#f7f7f7; border-top: 1px solid #ddd; padding: 4px 0 14px; }
+footer img { width:75px; height:49px; }
+
+footer img, .new img { cursor:pointer; }
+footer img:hover, footer img:active, .new img:hover, .new img:active { opacity:0.5; }
